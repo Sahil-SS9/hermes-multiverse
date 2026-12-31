@@ -504,43 +504,43 @@ Documentation-only; no style sheets are published.
 
 ![Gille — rick-and-morty](previews/gille/rick-and-morty.webp)
 
-## [Gottz](docs/characters/gottz.md)
+## [GottZ](docs/characters/gottz.md)
 
 ### anime
 
-![Gottz — anime](previews/gottz/anime.webp)
+![GottZ — anime](previews/gottz/anime.webp)
 
 ### chibi
 
-![Gottz — chibi](previews/gottz/chibi.webp)
+![GottZ — chibi](previews/gottz/chibi.webp)
 
 ### claymation-stop-motion
 
-![Gottz — claymation-stop-motion](previews/gottz/claymation-stop-motion.webp)
+![GottZ — claymation-stop-motion](previews/gottz/claymation-stop-motion.webp)
 
 ### disney
 
-![Gottz — disney](previews/gottz/disney.webp)
+![GottZ — disney](previews/gottz/disney.webp)
 
 ### gothic
 
-![Gottz — gothic](previews/gottz/gothic.webp)
+![GottZ — gothic](previews/gottz/gothic.webp)
 
 ### hyper-realistic
 
-![Gottz — hyper-realistic](previews/gottz/hyper-realistic.webp)
+![GottZ — hyper-realistic](previews/gottz/hyper-realistic.webp)
 
 ### ink-pen-sketch
 
-![Gottz — ink-pen-sketch](previews/gottz/ink-pen-sketch.webp)
+![GottZ — ink-pen-sketch](previews/gottz/ink-pen-sketch.webp)
 
 ### mecha
 
-![Gottz — mecha](previews/gottz/mecha.webp)
+![GottZ — mecha](previews/gottz/mecha.webp)
 
 ### rick-and-morty
 
-![Gottz — rick-and-morty](previews/gottz/rick-and-morty.webp)
+![GottZ — rick-and-morty](previews/gottz/rick-and-morty.webp)
 
 ## [I Sneeze Kittens](docs/characters/i-sneeze-kittens.md)
 

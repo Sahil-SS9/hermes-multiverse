@@ -30,7 +30,7 @@ Nous Research, Hermes Agent, linked creators, and third-party properties remain 
 | [Fleety13](docs/characters/fleety.md) | `fleety` | `established` | `community-use` | [record](characters/fleety/README.md) |
 | [GGB — Gummy Bee](docs/characters/ggb.md) | `ggb` | `excluded-by-user` | `community-use` | [record](characters/ggb/README.md) |
 | [Gille](docs/characters/gille.md) | `gille` | `provisional-sheet-conflicts-with-legacy-unknown-status` | `community-use` | [record](characters/gille/README.md) |
-| [Gottz](docs/characters/gottz.md) | `gottz` | `established` | `community-use` | [record](characters/gottz/README.md) |
+| [GottZ](docs/characters/gottz.md) | `gottz` | `established` | `community-use` | [record](characters/gottz/README.md) |
 | [I Sneeze Kittens](docs/characters/i-sneeze-kittens.md) | `i-sneeze-kittens` | `established` | `community-use` | [record](characters/i-sneeze-kittens/README.md) |
 | [MGF.654](docs/characters/mgf-654.md) | `mgf-654` | `established` | `community-use` | [record](characters/mgf-654/README.md) |
 | [Noctis](docs/characters/noctis.md) | `noctis` | `established` | `community-use` | [record](characters/noctis/README.md) |
