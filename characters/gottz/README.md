@@ -1,4 +1,4 @@
-# Gottz
+# GottZ
 
 - Design status: `established`
 - Rights status: `community-use`

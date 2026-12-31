@@ -52,7 +52,7 @@
     },
     {
       "path": "ATTRIBUTION.md",
-      "sha256": "b6ae5a0938d22cb69c660d47d3667c2c92fd770b7884c542cdf313bc669a2458",
+      "sha256": "64c844add25a5769ace726beb07ccf901667332f40caab5079a647eb6442e01c",
       "bytes": 6407
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "path": "GALLERY.md",
-      "sha256": "e33672978cb6fa449b99e1e5573f4254b0457ebba8a7a9e4abb1371a3edf6b22",
+      "sha256": "e09462306e208a4aca9398ccc5a3ac4b1a4e9ec2716a7be0bf36b9f138db20ac",
       "bytes": 25265
     },
     {
@@ -317,17 +317,17 @@
     },
     {
       "path": "characters/gottz/README.md",
-      "sha256": "dc1cf47e5e29a82b04f92928491ca7480b554c0b310a00609a5d98ab14e3d44e",
+      "sha256": "16c657eb7c94945378e8a2fa357e01f2f43bdb4dfd63557128ee4e2fcc79b85a",
       "bytes": 679
     },
     {
       "path": "characters/gottz/manifest.json",
-      "sha256": "e0d183061607510f18d80971b46a66a42f417617724118e104a32b1ef6e8a2ef",
+      "sha256": "c4dfa6295bde123a57ad109e9dde431be35f7e089bf5958cec46300720a1a1d8",
       "bytes": 5278
     },
     {
       "path": "characters/gottz/references.md",
-      "sha256": "59d89fd6f5d6174fdcb44f3a4198c21187b306b38efe42ac3f0bb5b9f903cf47",
+      "sha256": "08e4b3e572d48492eb22fbd2c69cd749b18fb0d14c1d60720fe2e7de29383e6e",
       "bytes": 811
     },
     {
@@ -677,8 +677,8 @@
     },
     {
       "path": "docs/characters/gottz.md",
-      "sha256": "91bbe53618f2e9690d2d55d45239e4c977435b8e0710ac7fc6b035688b107069",
-      "bytes": 2100
+      "sha256": "8e7f71c73ecee79e4304e3899871862ebbd7206767d2d583ecad649929e38350",
+      "bytes": 2501
     },
     {
       "path": "docs/characters/i-sneeze-kittens.md",
@@ -782,7 +782,7 @@
     },
     {
       "path": "docs/music-videos/thank-you-nous-research-arts-bro.md",
-      "sha256": "499cdd46167dd6b5ea2b85217d7506d22ca849da570a0836ce4549f80f605a8b",
+      "sha256": "68aea6a24866200f102304514d86f8b156fe404d25b68e8bdf036f7583612cea",
       "bytes": 5175
     },
     {

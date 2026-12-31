@@ -35,7 +35,7 @@ A community fan-made music video celebrating Nous Research. The source credits A
 - [Brooklyn / Heartbreaker](../characters/brooklyn-heartbreaker.md) appears around **00:40–00:42**, painting a Nous poster or logo panel depicting Nous Girl inside a workshop-like vehicle space. The source establishes the appearance but no new Brooklyn lore.
 - A small green [Cthulhu](../characters/cthulhu.md) figure is visible in the open equipment cupboard beside Brooklyn. The source preserves it as a visual cameo only and does not assert additional lore.
 - [Suzu](../characters/suzu.md) appears around **00:54**, interacting with a large industrial electrical device in a workshop. A possible relationship to Nous Girl remains explicitly unconfirmed.
-- [Don Piedro](../characters/don-piedro.md) appears around **01:08** in a night-time go-kart sequence, passing [Gottz](../characters/gottz.md) and [TunaCookie](../characters/tunacookie.md).
+- [Don Piedro](../characters/don-piedro.md) appears around **01:08** in a night-time go-kart sequence, passing [GottZ](../characters/gottz.md) and [TunaCookie](../characters/tunacookie.md).
 - [Teknium](../characters/teknium.md) appears around **01:50** in a lighthouse- or tower-like operations room with monitors, cables and support equipment. Mike identifies the scene as Teknium helping people worldwide from the tower; the page records that attribution without adding new lore.
 - [NousGirl](../characters/nousgirl.md) appears around **02:00**, receiving a lantern from an unidentified long-haired figure. [ee.dd](../characters/ee-dd.md), a community moderator, appears as the small green frog-like meme avatar on her shoulder. The avatar remains a third-party meme-style visual cameo.
 - [quark2world](../characters/quark2world.md) appears around **02:09**, operating a large industrial machine. The source connects the identity with HermelinChat but leaves any association with the amglolification account unconfirmed.
@@ -44,7 +44,7 @@ A community fan-made music video celebrating Nous Research. The source credits A
 ## Additional identifications recorded by the source
 
 - [adolan](../characters/adolan.md) is featured; the legacy page gives no timestamp or scene description.
-- [TunaCookie](../characters/tunacookie.md) and [Gottz](../characters/gottz.md) are identified in the go-kart sequence with Don Piedro.
+- [TunaCookie](../characters/tunacookie.md) and [GottZ](../characters/gottz.md) are identified in the go-kart sequence with Don Piedro.
 - [shawncleta](../characters/shawncleta.md) is identified as the person in the garden after sunrise and as the blue pixel-faced figure giving an **o7 salute** around **02:34**.
 - [Witcheer](../characters/witcheer.md) is the duck communicating with Kainan on a screen. The source identifies them as separate community members but does not record an exact timestamp.
 - [tdamre](../characters/tdamre.md) is identified as the masked person; the legacy page gives no timestamp.

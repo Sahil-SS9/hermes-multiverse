@@ -1,4 +1,4 @@
-# Gottz — supporting references
+# GottZ — supporting references
 
 Shared references remain single-copy previews in the central reference gallery.
 
